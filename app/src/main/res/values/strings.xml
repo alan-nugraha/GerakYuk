@@ -1,0 +1,151 @@
+<resources>
+    <string name="app_name">GerakYuk</string>
+    <string name="tagline">Jadwal olahraga mahasiswa</string>
+
+    <string name="drawer_open">Buka menu navigasi</string>
+    <string name="drawer_close">Tutup menu navigasi</string>
+    <string-array name="tabs">
+        <item>Akan datang</item>
+        <item>Selesai</item>
+        <item>Semua</item>
+    </string-array>
+    <string name="new_schedule">Jadwal baru</string>
+    <string name="progress_label">Aktif minggu ini</string>
+    <string name="progress_value">%1$d / %2$d menit</string>
+    <string name="progress_remaining">%1$d menit lagi untuk capai target WHO</string>
+    <string name="progress_reached">Target WHO minggu ini tercapai. Mantap!</string>
+    <string name="progress_description">Progres target mingguan</string>
+    <string name="schedule_saved">Jadwal %1$s disimpan</string>
+
+    <string name="nav_schedule">Jadwal saya</string>
+    <string name="nav_place">Cari tempat olahraga</string>
+    <string name="nav_who">Panduan aktivitas fisik WHO</string>
+    <string name="nav_about">Tentang GerakYuk</string>
+    <string name="place_query_default">tempat olahraga</string>
+    <string name="who_url">https://www.who.int/news-room/fact-sheets/detail/physical-activity</string>
+
+    <string name="weight">Berat badan</string>
+    <string name="weight_title">Berat badan (kg)</string>
+    <string name="weight_message">Dipakai untuk menghitung estimasi kalori.</string>
+    <string name="weight_saved">Berat badan disimpan</string>
+    <string name="error_weight">Isi angka antara %1$d dan %2$d</string>
+    <string name="clear_done">Hapus riwayat selesai</string>
+    <string name="clear_done_message">Semua jadwal yang sudah selesai akan dihapus dan progres minggu ini dihitung ulang.</string>
+    <string name="no_done">Belum ada riwayat latihan</string>
+
+    <string name="item_when">%1$s · %2$s</string>
+    <string name="item_details">%1$d menit · %2$s · ±%3$d kkal</string>
+    <string name="item_repeat">\nRutin: %1$s</string>
+    <string name="done">Selesai</string>
+    <string name="more_actions">Aksi lainnya</string>
+    <string name="empty_title">Belum ada jadwal</string>
+    <string name="empty_message">Mulai dari 30 menit, 5 kali seminggu, sudah cukup memenuhi target WHO.</string>
+    <string name="empty_done_title">Belum ada latihan selesai</string>
+    <string name="empty_done_message">Tandai jadwal sebagai selesai untuk melihat riwayat dan progres mingguan.</string>
+    <string name="empty_action">Buat jadwal pertama</string>
+
+    <string name="detail">Lihat detail</string>
+    <string name="mark_done">Tandai selesai</string>
+    <string name="mark_undone">Batalkan selesai</string>
+    <string name="marked_done">Mantap! %1$d menit tercatat</string>
+    <string name="marked_done_next">Tercatat. Jadwal berikutnya: %1$s</string>
+    <string name="marked_undone">Ditandai belum selesai</string>
+    <string name="share">Bagikan</string>
+    <string name="share_via">Bagikan lewat</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Hapus</string>
+    <string name="delete_title">Hapus jadwal?</string>
+    <string name="delete_message">Jadwal %1$s pada %2$s akan dihapus.</string>
+    <string name="deleted">Jadwal dihapus</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="no_app">Tidak ada aplikasi yang bisa membuka ini</string>
+
+    <string name="title_new">Jadwal baru</string>
+    <string name="title_edit">Edit jadwal</string>
+    <string name="section_exercise">Latihan</string>
+    <string name="pick_exercise">Pilih jenis latihan</string>
+    <string name="change">Ganti</string>
+    <string name="section_time">Waktu</string>
+    <string name="pick_date">Pilih tanggal</string>
+    <string name="pick_time">Pilih jam</string>
+    <string name="section_duration">Durasi</string>
+    <string name="duration_value">%1$d menit</string>
+    <string name="section_intensity">Intensitas</string>
+    <string name="intensity_light">Ringan</string>
+    <string name="intensity_moderate">Sedang</string>
+    <string name="intensity_vigorous">Berat</string>
+    <string-array name="intensities">
+        <item>@string/intensity_light</item>
+        <item>@string/intensity_moderate</item>
+        <item>@string/intensity_vigorous</item>
+    </string-array>
+    <string name="intensity_help">Tes bicara: ringan = masih bisa bernyanyi, sedang = bisa bicara tapi tidak bernyanyi, berat = sulit bicara.</string>
+    <string name="section_repeat">Ulangi setiap</string>
+    <string name="repeat_help">Kosongkan bila hanya sekali. Saat ditandai selesai, jadwal berikutnya dibuat otomatis.</string>
+    <string name="section_reminder">Pengingat</string>
+    <string name="reminder_switch">Pasang alarm di aplikasi Jam</string>
+    <string name="reminder_before">Bunyikan</string>
+    <string-array name="reminder_labels">
+        <item>Tepat saat mulai</item>
+        <item>5 menit sebelumnya</item>
+        <item>15 menit sebelumnya</item>
+        <item>30 menit sebelumnya</item>
+        <item>1 jam sebelumnya</item>
+    </string-array>
+    <integer-array name="reminder_minutes">
+        <item>0</item>
+        <item>5</item>
+        <item>15</item>
+        <item>30</item>
+        <item>60</item>
+    </integer-array>
+    <string name="section_other">Detail lain (opsional)</string>
+    <string name="location">Lokasi</string>
+    <string name="location_hint">Contoh: GOR kampus</string>
+    <string name="note">Catatan</string>
+    <string name="note_hint">Contoh: bawa handuk, pemanasan 5 menit</string>
+    <string name="save_schedule">Simpan jadwal</string>
+    <string name="error_exercise">Pilih jenis latihan dulu</string>
+    <string name="error_time_empty">Pilih tanggal dan jam latihan</string>
+    <string name="error_time_past">Waktu sudah lewat. Pilih jam setelah sekarang.</string>
+    <string name="exercise_unknown">Latihan dari link tidak dikenal, silakan pilih manual</string>
+    <string name="schedule_not_found">Jadwal tidak ditemukan</string>
+    <string name="discard_title">Buang perubahan?</string>
+    <string name="discard_message">Isian yang belum disimpan akan hilang.</string>
+    <string name="discard">Buang</string>
+    <string name="keep_editing">Lanjut isi</string>
+
+    <string name="title_pick_exercise">Pilih latihan</string>
+    <string name="exercise_calories">±%1$d kkal per %2$d menit</string>
+    <string name="selected">Terpilih</string>
+
+    <string name="title_detail">Detail jadwal</string>
+    <string name="status_planned">Terjadwal</string>
+    <string name="status_done">Selesai</string>
+    <string name="detail_icon_description">Ikon latihan. Ketuk untuk info MET, ketuk dua kali untuk tandai selesai.</string>
+    <string name="detail_gesture_hint">Tip: ketuk dua kali ikon untuk menandai selesai</string>
+    <string name="detail_duration">%1$d menit · intensitas %2$s</string>
+    <string name="detail_calories">Sekitar %1$d kkal (berat %2$d kg)</string>
+    <string name="detail_repeat">Rutin setiap %1$s</string>
+    <string name="detail_no_repeat">Sekali saja</string>
+    <string name="detail_find_place">Cari %1$s terdekat</string>
+    <string name="detail_no_note">Tidak ada catatan</string>
+    <string name="met_info">%1$s: MET %2$s (intensitas sedang)</string>
+    <string name="set_alarm">Pasang alarm</string>
+    <string name="add_calendar">Ke kalender</string>
+    <string name="alarm_message">GerakYuk: waktunya %1$s</string>
+    <string name="calendar_title">%1$s - GerakYuk</string>
+    <string name="schedule_updated">Jadwal diperbarui</string>
+    <string name="copy">Salin</string>
+    <string name="copied">Catatan disalin</string>
+
+    <string name="title_about">Tentang</string>
+    <string name="about_target_title">Target mingguan</string>
+    <string name="about_target_text">WHO menyarankan orang dewasa (18–64 tahun) melakukan aktivitas fisik intensitas sedang minimal 150 menit per minggu, atau 75 menit intensitas berat. GerakYuk menjumlahkan durasi latihan yang sudah ditandai selesai dari Senin sampai Minggu.\n\nSumber: https://www.who.int/news-room/fact-sheets/detail/physical-activity</string>
+    <string name="about_calorie_title">Estimasi kalori</string>
+    <string name="about_calorie_text">Kalori = MET × faktor intensitas × berat badan (kg) × durasi (jam). Faktor intensitas: ringan 0,8, sedang 1,0, berat 1,2. Nilai MET diambil dari Compendium of Physical Activities, jadi hasilnya perkiraan, bukan angka pasti.\n\nSumber: https://pacompendium.com</string>
+    <string name="about_tips_title">Tips memulai</string>
+    <string name="about_tips_text">• Mulai dari jalan cepat 30 menit di sela jadwal kuliah.\n• Pasang alarm agar tidak lupa, lalu tambahkan ke kalender.\n• Pemanasan 5 menit sebelum dan pendinginan sesudah latihan.\n• Cukupi minum air putih.</string>
+    <string name="about_app_text">Dibuat untuk Tugas 1 mata kuliah Pemrograman Android, Universitas Siber Asia.</string>
+</resources>

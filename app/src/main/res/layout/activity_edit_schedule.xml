@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".EditScheduleActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding">
+
+        <TextView
+            style="@style/SectionLabel"
+            android:layout_marginTop="0dp"
+            android:text="@string/section_exercise" />
+
+        <LinearLayout
+            android:id="@+id/exercise_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_field"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:minHeight="64dp"
+            android:orientation="horizontal"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp">
+
+            <ImageView
+                android:id="@+id/exercise_icon"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/bg_icon_circle"
+                android:importantForAccessibility="no"
+                android:padding="8dp"
+                app:tint="@color/primary"
+                tools:src="@drawable/ic_fitness_center" />
+
+            <TextView
+                android:id="@+id/exercise_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:textAppearance="?attr/textAppearanceTitleMedium"
+                tools:text="@string/pick_exercise" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/change"
+                android:textAppearance="?attr/textAppearanceLabelLarge"
+                android:textColor="@color/primary" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/exercise_error"
+            style="@style/ErrorText"
+            android:accessibilityLiveRegion="polite" />
+
+        <TextView
+            style="@style/SectionLabel"
+            android:text="@string/section_time" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/button_date"
+                style="@style/Widget.Material3.Button.OutlinedButton.Icon"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="3"
+                android:minHeight="@dimen/touch_target"
+                android:text="@string/pick_date"
+                app:icon="@drawable/ic_event" />
+
+            <Button
+                android:id="@+id/button_time"
+                style="@style/Widget.Material3.Button.OutlinedButton.Icon"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="2"
+                android:minHeight="@dimen/touch_target"
+                android:text="@string/pick_time"
+                app:icon="@drawable/ic_schedule" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/time_error"
+            style="@style/ErrorText"
+            android:accessibilityLiveRegion="polite" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="4dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/duration_title"
+                style="@style/SectionLabel"
+                android:layout_width="0dp"
+                android:layout_marginTop="0dp"
+                android:layout_marginBottom="0dp"
+                android:layout_weight="1"
+                android:labelFor="@+id/seek_duration"
+                android:text="@string/section_duration" />
+
+            <TextView
+                android:id="@+id/label_duration"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceTitleMedium"
+                tools:text="30 menit" />
+        </LinearLayout>
+
+        <SeekBar
+            android:id="@+id/seek_duration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/touch_target" />
+
+        <TextView
+            style="@style/SectionLabel"
+            android:text="@string/section_intensity" />
+
+        <RadioGroup
+            android:id="@+id/radio_intensity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:checkedButton="@+id/intensity_moderate"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/intensity_light"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:minHeight="@dimen/touch_target"
+                android:text="@string/intensity_light" />
+
+            <RadioButton
+                android:id="@+id/intensity_moderate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:minHeight="@dimen/touch_target"
+                android:text="@string/intensity_moderate" />
+
+            <RadioButton
+                android:id="@+id/intensity_vigorous"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:minHeight="@dimen/touch_target"
+                android:text="@string/intensity_vigorous" />
+        </RadioGroup>
+
+        <TextView
+            style="@style/HelperText"
+            android:text="@string/intensity_help" />
+
+        <TextView
+            style="@style/SectionLabel"
+            android:text="@string/section_repeat" />
+
+        <LinearLayout
+            android:id="@+id/repeat_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <TextView
+            style="@style/HelperText"
+            android:text="@string/repeat_help" />
+
+        <TextView
+            style="@style/SectionLabel"
+            android:text="@string/section_reminder" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switch_reminder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/touch_target"
+            android:text="@string/reminder_switch"
+            android:textAppearance="?attr/textAppearanceBodyLarge" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:labelFor="@+id/spinner_reminder"
+            android:text="@string/reminder_before" />
+
+        <Spinner
+            android:id="@+id/spinner_reminder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="@dimen/touch_target" />
+
+        <TextView
+            style="@style/SectionLabel"
+            android:text="@string/section_other" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:layout_marginTop="0dp"
+            android:labelFor="@+id/edit_location"
+            android:text="@string/location" />
+
+        <EditText
+            android:id="@+id/edit_location"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/location_hint"
+            tools:ignore="LabelFor"
+            android:importantForAutofill="no"
+            android:imeOptions="actionNext"
+            android:inputType="textCapWords"
+            android:minHeight="@dimen/touch_target"
+            android:nextFocusDown="@+id/edit_note" />
+
+        <TextView
+            style="@style/FieldLabel"
+            android:labelFor="@+id/edit_note"
+            android:text="@string/note" />
+
+        <EditText
+            android:id="@+id/edit_note"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top"
+            android:hint="@string/note_hint"
+            tools:ignore="LabelFor"
+            android:importantForAutofill="no"
+            android:inputType="textMultiLine|textCapSentences"
+            android:maxLines="4"
+            android:minHeight="@dimen/touch_target" />
+
+        <Button
+            android:id="@+id/button_save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:minHeight="56dp"
+            android:onClick="saveSchedule"
+            android:text="@string/save_schedule" />
+    </LinearLayout>
+</ScrollView>

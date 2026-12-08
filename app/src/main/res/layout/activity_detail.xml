@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".DetailActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/screen_padding">
+
+            <ImageView
+                android:id="@+id/detail_icon"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:background="@drawable/bg_icon_circle"
+                android:clickable="true"
+                android:contentDescription="@string/detail_icon_description"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackgroundBorderless"
+                android:padding="18dp"
+                app:tint="@color/primary"
+                tools:src="@drawable/ic_directions_run" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/detail_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="?attr/textAppearanceHeadlineSmall"
+                    android:textStyle="bold"
+                    tools:text="Lari" />
+
+                <TextView
+                    android:id="@+id/detail_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:drawablePadding="4dp"
+                    android:textAppearance="?attr/textAppearanceLabelLarge"
+                    android:textColor="@color/primary"
+                    tools:text="Terjadwal" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            style="@style/HelperText"
+            android:layout_marginTop="0dp"
+            android:paddingStart="@dimen/screen_padding"
+            android:paddingEnd="@dimen/screen_padding"
+            android:text="@string/detail_gesture_hint" />
+
+        <com.google.android.material.divider.MaterialDivider
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout style="@style/InfoRow">
+
+            <ImageView
+                style="@style/InfoIcon"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_event" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp">
+
+                <TextView
+                    android:id="@+id/detail_date"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="?attr/textAppearanceBodyLarge"
+                    tools:text="Senin, 14 Desember 2026" />
+
+                <TextView
+                    android:id="@+id/detail_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="?attr/textAppearanceBodyMedium"
+                    android:textColor="@color/on_surface_variant"
+                    tools:text="06:30 - 07:15" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout style="@style/InfoRow">
+
+            <ImageView
+                style="@style/InfoIcon"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_schedule" />
+
+            <TextView
+                android:id="@+id/detail_duration"
+                style="@style/InfoText"
+                tools:text="45 menit · intensitas Sedang" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/InfoRow">
+
+            <ImageView
+                style="@style/InfoIcon"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_fitness_center" />
+
+            <TextView
+                android:id="@+id/detail_calories"
+                style="@style/InfoText"
+                tools:text="Sekitar 360 kkal (berat 60 kg)" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/InfoRow">
+
+            <ImageView
+                style="@style/InfoIcon"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_event_repeat" />
+
+            <TextView
+                android:id="@+id/detail_repeat"
+                style="@style/InfoText"
+                tools:text="Rutin setiap Sen, Kam" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_location"
+            style="@style/InfoRow"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                style="@style/InfoIcon"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_place" />
+
+            <TextView
+                android:id="@+id/detail_location"
+                style="@style/InfoText"
+                android:textColor="@color/primary"
+                tools:text="GOR kampus" />
+        </LinearLayout>
+
+        <LinearLayout style="@style/InfoRow">
+
+            <ImageView
+                style="@style/InfoIcon"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_edit" />
+
+            <TextView
+                android:id="@+id/detail_note"
+                style="@style/InfoText"
+                android:background="?attr/selectableItemBackground"
+                tools:text="Bawa handuk" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_done"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/screen_padding"
+            android:layout_marginTop="24dp"
+            android:layout_marginEnd="@dimen/screen_padding"
+            android:minHeight="56dp"
+            android:text="@string/mark_done"
+            app:icon="@drawable/ic_check" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/screen_padding"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="@dimen/screen_padding"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/button_alarm"
+                style="@style/Widget.Material3.Button.OutlinedButton.Icon"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:minHeight="@dimen/touch_target"
+                android:text="@string/set_alarm"
+                app:icon="@drawable/ic_alarm" />
+
+            <Button
+                android:id="@+id/button_calendar"
+                style="@style/Widget.Material3.Button.OutlinedButton.Icon"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:minHeight="@dimen/touch_target"
+                android:text="@string/add_calendar"
+                app:icon="@drawable/ic_calendar_month" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
